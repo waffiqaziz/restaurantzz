@@ -5,7 +5,11 @@
 [![Flutter Testing](https://github.com/waffiqaziz/restaurantzz/actions/workflows/flutter-test.yml/badge.svg)](https://github.com/waffiqaziz/restaurantzz/actions/workflows/flutter-test.yml)
 [![codecov](https://codecov.io/gh/waffiqaziz/restaurantzz/graph/badge.svg?token=W2M08GY7CJ)](https://codecov.io/gh/waffiqaziz/restaurantzz)
 
-**Restaurantzz** is a Prototype Flutter-based restaurant recommendation app. The app allows users to discover and explore recommended restaurants with an elegant and responsive UI. It supports both dark and light themes based on system preferences, and utilizes modern features such as Material 3 UI and Hero animations.
+**Restaurantzz** is a Prototype Flutter-based restaurant recommendation app. The app allows users to discover and explore recommended restaurants with an elegant and responsive UI. It supports both dark and light themes based on system preferences, and utilizes modern features such as Material 3 UI and Hero animations. This project was developed for educational and portfolio purposes only
+
+## 📌 API Attribution
+
+This project use API provided by Dicoding Indonesia. All rights to the API and its associated resources belong to Dicoding Indonesia.
 
 ## 🛠️ Getting Started
 
