@@ -9,7 +9,7 @@
 
 ## 📌 API Attribution
 
-This project use API provided by Dicoding Indonesia. All rights to the API and its associated resources belong to Dicoding Indonesia.
+This project use API provided by [Dicoding Indonesia](https://dicoding.com/). All rights to the API and its associated resources belong to [Dicoding Indonesia](https://dicoding.com/).
 
 ## 🛠️ Getting Started
 
